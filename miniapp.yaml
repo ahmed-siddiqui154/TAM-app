@@ -1,0 +1,4 @@
+name: todo-reminder-miniapp
+port: 8080
+healthcheck:
+  path: /health

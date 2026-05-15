@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Reminder Miniapp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>✅ Todo + Reminder Miniapp</h1>
+        <p id="identity">Loading user...</p>
+      </header>
+
+      <section class="card">
+        <h2>Add Task</h2>
+        <form id="todo-form">
+          <input id="title" type="text" placeholder="Task title" required />
+          <input id="dueAt" type="datetime-local" required />
+          <button type="submit">Add</button>
+        </form>
+        <small>Tasks are stored in your browser (localStorage).</small>
+      </section>
+
+      <section class="card">
+        <h2>Outstanding Tasks</h2>
+        <ul id="todo-list"></ul>
+      </section>
+
+      <section class="card alert" id="reminder-box" hidden></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
